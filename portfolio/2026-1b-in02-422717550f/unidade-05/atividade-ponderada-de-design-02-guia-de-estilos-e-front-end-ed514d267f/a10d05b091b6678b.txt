@@ -1,0 +1,13 @@
+Resposta:
+
+Link para o guia de estilos:
+https://www.figma.com/design/6BaGgeArkMLwSX439j1OD7/Guia-de-Estilos?node-id=0-1&t=GUoYKLRkYoVqYdoE-1
+
+Link para o front-end:
+https://git.inteli.edu.br/graduacao/2026-1b/t24/ponderada/pablo-marchina/UX/ponderada_sem5_mod2.git
+
+Caso não funcione o pages:
+https://pablo-marchina.github.io/ponderada_sem5_mod2_github/
+
+Link para o vídeo de 2 minutos:
+https://drive.google.com/file/d/1UgtQ59tpptuEpv0lKc3aDVM-cbd_4wKc/view?usp=sharing

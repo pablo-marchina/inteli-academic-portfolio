@@ -1,0 +1,23 @@
+Resposta:
+
+O gerenciamento de riscos pode ser conduzido de duas formas: de maneira estática, quando é feito uma única vez no início do projeto e não revisitado, ou de maneira iterativa, quando acompanha o ciclo de vida do desenvolvimento sendo continuamente atualizado conforme o projeto evolui. Segundo o PMBOK (PMI, 2021) e as abordagens ágeis como o Scrum (Schwaber e Sutherland, 2020), ambientes de alta incerteza técnica exigem o modelo iterativo justamente porque os riscos não são estáticos, eles se transformam, se materializam parcialmente e geram novos desdobramentos ao longo do desenvolvimento. O Scrum, especificamente, estrutura o trabalho em sprints curtos que tornam o gerenciamento iterativo de riscos não apenas recomendado, mas intrínseco à metodologia. A inspeção contínua dos resultados de cada sprint e a adaptação do planejamento com base nesses resultados são, na prática, o mecanismo pelo qual os riscos são reavaliados ciclicamente, e não apenas registrados uma vez. No nosso caso, com o Masterclass, adotamos claramente esse modelo, e isso fica evidente em várias decisões que tomamos ao longo do projeto.
+
+
+
+
+A primeira delas é o próprio momento em que construímos a Matriz de Riscos, ela foi documentada na Sprint 4, no meio do desenvolvimento, e não antes de começarmos. Desde o início sabíamos que nossa equipe tinha pouca experiência técnica em programação, o que tornava impossível prever todos os riscos com precisão antes de colocar a mão na massa. Com entregas semanais e um escopo que foi sendo refinado ao longo das sprints, faria pouco sentido tratar os riscos como uma lista fechada definida de uma vez por todas, exatamente o que a teoria prevê ao recomendar que o planejamento de riscos seja revisado a cada ciclo em projetos incrementais.
+
+
+
+
+Além disso, cada risco que mapeamos veio acompanhado de KPIs diretamente vinculados aos ciclos de sprint, metas como "menos de um bug crítico por sprint" ou "90% das entregas no prazo de cada sprint" só fazem sentido se você está olhando para elas com regularidade. Não é coincidência que a expressão "cada sprint" aparece repetida em vários riscos do nosso GDD, foi uma escolha deliberada de monitorar continuamente, aplicando na prática o que frameworks como o Scrum descrevem como inspeção e adaptação contínuas, e não só registrar os riscos uma vez e seguir em frente.
+
+
+
+
+Isso também se reflete nos planos de resposta que definimos. O risco de abandono por fricção cognitiva, por exemplo, foi tratado com playtests sucessivos justamente porque não tinha como saber de antemão se o ritmo do jogo estava bom, era preciso testar, observar e ajustar. A cada sessão, reavaliávamos o risco com base em dados reais de uso e calibrávamos elementos como a dificuldade das perguntas e as dicas do Wink. Esse ciclo de identificar, responder e reavaliar é exatamente o que a teoria de gerenciamento iterativo de riscos descreve como o processo de monitoramento contínuo, e no Masterclass ele aconteceu de forma concreta a cada sprint.
+
+
+
+
+Por fim, alguns dos nossos riscos mais críticos eram impossíveis de gerenciar de outra forma. O risco de percepção de propaganda excessiva, algo que a própria Harvard Business Review aponta como uma rejeição natural do público jovem a iniciativas que parecem marketing disfarçado, só poderia ser validado com feedbacks externos coletados ao longo do desenvolvimento, não com uma análise feita antes de qualquer usuário ter tocado no produto. O mesmo vale para a conformidade com a LGPD, que exigia verificação a cada nova publicação. Num mercado tão dinâmico quanto o financeiro brasileiro, com o Pix dominando os meios de pagamento (BCB, 2025) e 76% das famílias endividadas (OABPREV-PR, 2024), um gerenciamento estático simplesmente não teria dado conta da realidade que o Masterclass se propôs a enfrentar, e é exatamente por isso que a teoria recomenda o modelo iterativo para contextos como o nosso.

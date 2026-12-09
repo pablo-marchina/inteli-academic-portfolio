@@ -1,0 +1,7 @@
+Resposta:
+
+Projeto da atividade ponderada da semana 3: (Jogo do alien)
+
+https://git.inteli.edu.br/graduacao/2026-1a/t24/ponderada/pablo-marchina/comp/ponderada_sem3.git
+
+OBS: Mudei o fundo e os obstáculos e adicionei as funções de pulo em vez de voo e a plataforma lua desaparecer ao pousar nela.

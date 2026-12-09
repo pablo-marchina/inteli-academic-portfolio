@@ -1,0 +1,35 @@
+Resposta:
+
+1. Contexto
+Vou relatar uma situação recente. Um colega, que vou chamar de L., assumiu duas tarefas durante a planning e, nas Dailys, dizia que “estava tudo bem”. Porém, na Review, as entregas estavam incompletas. Não eram as primeiras vezes que isso acontecia. Na Sprint 3, quando eu atuava como Scrum Master, ocorreu algo parecido: os cards no GitLab indicavam “Em andamento”, mas os commits não mostravam o andamento real das tarefas. Conseguimos entregar o incremento à Mastercard, mas isso só foi possível porque outras pessoas da equipe finalizaram o que estava pendente, e o problema não foi discutido de forma direta. 
+
+
+
+
+2. Sentimentos
+Eu me senti frustrado nessa situação. Fiquei ansioso e nervoso com os prazos e com a presença da Mastercard em cada Sprint. Também me senti pressionado por estar envolvido no contexto e atuar como Scrum Master ao mesmo tempo. Além disso, fiquei confuso e inseguro sobre como agir naquele momento.
+
+
+
+
+3. Necessidades
+Eu precisava de confiabilidade, para que o que fosse combinado no Planning fosse entregue ou sinalizado com antecedência. Também precisava de transparência, para que o andamento real do trabalho fosse visível para todos. Buscava alinhamento dentro do time, para evitar surpresas na Review. E precisava de segurança no processo de entrega, evitando dependência de correções feitas no final do Sprint.
+
+
+
+
+4. Pedidos
+Para o L.: quando perceber que não vai conseguir entregar uma tarefa no prazo, pode avisar com pelo menos três dias de antecedência da Review, seja no Daily ou abrindo uma issue no GitLab?
+
+
+
+
+Para o grupo: podemos combinar que um card só entra em “Em andamento” quando houver pelo menos um commit relacionado?
+
+
+
+
+Para o próximo Scrum Master: no Planning, podemos mapear claramente as dependências entre issues diretamente no GitLab, antes do início da Sprint?
+
+
+https://chatgpt.com/share/69fe0b05-90f0-83e9-a897-a4e88366ff2a

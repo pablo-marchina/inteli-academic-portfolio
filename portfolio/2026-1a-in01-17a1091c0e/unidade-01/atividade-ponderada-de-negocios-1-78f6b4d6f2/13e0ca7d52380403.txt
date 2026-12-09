@@ -1,0 +1,21 @@
+Resposta:
+
+a) Etapas do Design Sprint e sua contribuição para o MVP
+Etapa 1: Imersão no problema
+A equipe analisa profundamente a jornada do usuário (Ex: ir ao trabalho, dividir carona, etc.) para compreender de forma concreta os desafios envolvidos (Ex: tempo de espera elevado, rotas ineficientes, altos custos, etc.). Define-se o escopo do sprint, garantindo que as soluções propostas respondam a problemas reais, e não a suposições.
+Etapa 2: Ideação (brainstorming)
+Com o problema bem definido, a equipe realiza sessões de brainstorming para gerar diversas ideias de solução, como algoritmos de rotas inteligentes, incentivos para motoristas, gamificação, etc. O foco é estimular o pensamento “fora da caixa”.
+Etapa 3: Seleção da solução
+As ideias geradas são analisadas e discutidas coletivamente, levando em conta pontos como viabilidade e impacto. A equipe, então, seleciona a solução com maior potencial para ser desenvolvida no protótipo. Por exemplo: priorizar apenas funcionalidades essenciais, como matching entre motoristas e passageiros e sugestão de rotas, deixando de fora recursos mais complexos como pagamentos ou chat avançado.
+Etapa 4: Prototipagem
+A solução escolhida é transformada em um protótipo, um modelo que simula a experiência do usuario. O objetivo é permitir uma avaliação rápida sem grandes investimentos.
+Etapa 5: Testes com usuários
+O protótipo é testado com usuários reais para coletar feedbacks. Essa etapa permite identificar pontos de melhoria e validar se a solução atende às necessidades do público antes de investir no desenvolvimento completo.
+O Design Sprint contribui diretamente para a criação do MVP, pois possibilita testar soluções em um curto período de tempo, coletar feedbacks relevantes e reduzir riscos, evitando investimentos elevados antes da validação da ideia.
+
+
+
+
+b) Funcionalidade mínima viável para o MVP
+Uma funcionalidade mínima viável para o MVP do aplicativo seria a conexão de usuários para encontrar caronas compartilhadas. O sistema utilizaria inteligência artificial para identificar rotas compatíveis e horários semelhantes, como, por exemplo, a ida ao trabalho de usuários que se deslocam para regiões próximas.
+Essa funcionalidade é essencial porque resolve o principal problema do aplicativo: otimizar o transporte compartilhado. Além disso, as informações coletadas permitem melhorar futuras recomendações, conectando usuários com preferências semelhantes, o que gera uma melhor experiência e aumenta a eficiência do compartilhamento.

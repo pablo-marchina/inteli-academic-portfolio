@@ -1,0 +1,63 @@
+Resposta:
+
+Pablo Marchina - HUD: Heads-Up Display
+O que é uma HUD?
+Uma HUD (Heads-Up Display) é a camada de interface visual que fica no topo de uma tela principal, normalmente usada em jogos ou simuladores, pois servem para exibir informações essenciais sem que o usuário precise desviar o olhar do foco principal. O nome vem da aviação, onde pilotos tinham que ter os dados de voo diretamente no visor para conseguir continuar a olhar o horizonte.
+
+
+
+
+Uma HUD funciona como um painel  transparente, porque ela está na tela do usuário o tempo todo, por isso que ela precisa ser discreta o suficiente para não atrapalhar a experiência. Seu principal papel é facilitar a obtenção de informação, por exemplo,em vez do jogador ter que pausar o jogo para ver alguma coisa no menu, o jogador tem essas informações atualizadas na sua visão periférica, deixando a experiência mais fluida..
+
+
+
+
+Os elementos mais comuns de uma HUD são a barra de vida, munição, minimapa, pontuação, tempo, situação do jogador e alertas. O principal ponto de atenção ao fazer uma HUD é achar um bom nível de informações na tela, pois informação demais irá atrapalhar a jogabilidade do jogador. 
+
+
+
+
+
+Referência e Inspiração: Cyberpunk 2077
+Cyberpunk 2077 foi usado de referência já que o jogo se passa num futuro onde implantes no olho são comuns e toda a HUD existe na história como um implante do personagem.
+
+
+
+
+A interface é dividida em 4 áreas fixas: minimapa, objetivos de missão, informações de combate e equipamentos disponíveis. Todas essas informações ficam na visão periférica do jogador, sem forçar o foco para nenhum canto específico da tela, o que aumenta a imersão e deixa a experiência mais fluida. O jogador não sente que está lendo dados numa tela,  sente que está enxergando através dos olhos do personagem.
+
+
+
+
+ 
+
+
+
+
+Descrição da Experiência na Atividade Prática
+Comecei planejando HUD e pensando em quais informações eram essenciais e quais poderiam aparecer só quando necessário. Com isso definido, o desenho foi feito no Figma, que facilitou bastante o trabalho por ter ferramentas de alinhamento e como definir as camadas.
+
+
+
+
+A maior dificuldade foi organizar os elementos na tela sem atrapalhar o campo de visão. Em vários momentos tentei encaixar informações que pareciam importantes, mas que na prática poluíam a tela e tive que remover. Esse processo de tirar coisas foi mais difícil do que adicionar. O principal aprendizado foi entender que para a HUD cumprir seu papel, você precisa saber o que não mostrar. 
+
+
+
+
+Decisões e Justificativas
+
+
+
+
+A função mais importante da HUD é a detecção de entidades, o sistema que identifica e enquadra pessoas no campo de visão com informações.
+
+
+
+
+Ele existe para tornar o dia a dia mais fácil de interpretar, quando estamos na rua a coisa que temos menos conhecimento sobre são as outras pessoas. Saber quem está próximo, de qual direção está vindo e com qual comportamento, é uma informação muito interessante que pode ser usada para várias coisas.
+
+https://drive.google.com/file/d/1zHW4q5v_r4N8X9VwOFx61s42slQAu3z6/view?usp=sharing
+
+
+https://drive.google.com/file/d/17T0o3d8KbtKFimIREuJN59m5XJ6ayjhf/view?usp=sharing

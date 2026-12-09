@@ -1,0 +1,45 @@
+Resposta:
+
+1. Título do Jogo: 
+Hard Trial
+
+
+
+
+2. Contexto: 
+
+
+
+
+Em um mundo devastado por forças ancestrais, você é o último guardião capaz de enfrentar as criaturas que emergem das ruínas esquecidas.
+
+
+
+
+A cada segundo, novos inimigos surgem das sombras, determinados a eliminar qualquer sinal de resistência. Cercado por plataformas flutuantes e um campo de batalha implacável, sua única opção é lutar e sobreviver.
+
+
+
+
+3. Controles: 
+A ou ← (Seta Esquerda) – Move o personagem para a esquerda
+D ou → (Seta Direita) – Move o personagem para a direita
+W ou ↑ (Seta Para Cima) – Pular (apenas quando estiver no chão ou em uma plataforma)
+
+
+
+
+4. Link do código (Repositório Individual): 
+https://git.inteli.edu.br/graduacao/2026-1a/t24/ponderada/pablo-marchina/comp/ponderada_sem4.git
+
+
+
+
+5. Link da versão jogável: 
+https://ponderada-sem4-01f9fb.pages.git.inteli.edu.br/
+
+
+
+
+6. Dúvidas, dificuldades ou comentários?
+Não consegui fazer funcionar as outras spritesheets do jogador
