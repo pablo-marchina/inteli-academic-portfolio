@@ -1,0 +1,10 @@
+/acervo/
+/revisao/
+/.venv/
+/.env
+/.env.*
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.pytest_cache/
