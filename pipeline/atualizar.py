@@ -29,10 +29,11 @@ def baseline(root):
 
 def baseline_index(b):return {(r['turma'],r['atividade'],r['unidade']):r for r in b['atividades']}
 class Incremental(ClosedCollector):
-    def __init__(self,*args,baseline_data,**kw):
-        super().__init__(*args,**kw);self.initial=baseline_index(baseline_data)
-    def class_policy(self,r):return 'pensamento computacional' not in norm(r['nome']) and 'beecrowd' not in norm(r['nome'])
+    def __init__(self,*args,baseline_data,todas_fechadas=False,**kw):
+        super().__init__(*args,**kw);self.initial=baseline_index(baseline_data);self.todas_fechadas=todas_fechadas
+    def class_policy(self,r):return self.todas_fechadas or ('pensamento computacional' not in norm(r['nome']) and 'beecrowd' not in norm(r['nome']))
     def activity_policy(self,group,row,old):
+        if self.todas_fechadas:return 'collect'
         k=(group,row['title'],row['unit'])
         # Historical individually catalogued activities were explicitly retained by the user.
         if k in self.initial:return 'historico_preservado'
@@ -48,12 +49,13 @@ async def external(ctx,c,allowed,token):
         m=read(path);group=m['turma'];match=re.fullmatch(r'(.*) \[unidade ([^\]]+)\]',m['atividade'])
         if group not in allowed or not match:continue
         title,unit=match.groups()
-        if (group,title,unit) in previous or excluded(title):continue
+        if not c.todas_fechadas and ((group,title,unit) in previous or excluded(title)):continue
         record=c.state['turmas'].get(group,{}).get('atividades',{}).get(key(unit+'|'+title),{})
-        if record.get('estado')!='parcial':continue
+        if record.get('estado')!='parcial' and not (c.todas_fechadas and m.get('links')):continue
         for u in dict.fromkeys(m.get('links',[])):
             entry=m.get('recuperacao_externa',{}).get(u,{})
-            if entry.get('estado') in ('baixado','pendente') and not (entry.get('motivo')=='token_necessario' and token):continue
+            if entry.get('estado')=='baixado':continue
+            if entry.get('estado')=='pendente' and not (c.todas_fechadas or (entry.get('motivo')=='token_necessario' and token)):continue
             try:
                 p=urlsplit(u);prov={}
                 if p.scheme!='https' or p.username or p.password:raise gitlab.Pending('url_nao_suportada')
@@ -70,7 +72,7 @@ async def external(ctx,c,allowed,token):
             except Exception as e:entry={'estado':'pendente','motivo':str(e) if isinstance(e,gitlab.Pending) else type(e).__name__}
             c.archive.update(path.parent,lambda x:x.setdefault('recuperacao_externa',{}).update({u:entry}));print('EXTERNO',entry['estado'],entry.get('motivo',''),flush=True)
 
-def scope_from(raw,b):
+def scope_from(raw,b,todas_fechadas=False):
     r=read(raw/'relatorio-autonomo.json');inv=read(raw/'inventario-fechadas-v11.json');run=r.get('coleta_fechadas_v11',{})
     if not (run.get('completo') and inv.get('completo') and inv.get('filtro_confirmado') and inv.get('turmas') and all(eligible(x) for x in inv['turmas'])):raise ValueError('Última coleta/inventário fechado não completo; acervo atual preservado')
     roster={x['nome'] for x in inv['turmas']};groups=run.get('turmas',{})
@@ -87,27 +89,55 @@ def scope_from(raw,b):
             parts=Path(f['caminho']).parts
             if len(parts)>2 and parts[0]=='acervo':modules.setdefault(a['turma'],parts[1]);break
     rows=[]
+    metadata={}
+    if todas_fechadas:
+        for p in (raw/'atividades').rglob('metadata.json'):
+            m=read(p);k=(m['turma'],m['atividade'])
+            if k in metadata:raise ValueError('Metadado duplicado no acervo bruto')
+            metadata[k]=m
     for g in sorted(allowed):
-        if 'pensamento computacional' in norm(g) or 'beecrowd' in norm(g):continue
+        if not todas_fechadas and ('pensamento computacional' in norm(g) or 'beecrowd' in norm(g)):continue
         period,mod,_=class_parts(g);modules.setdefault(g,organizar.slug(period+'-'+mod)+'-'+hashlib.sha256(g.encode()).hexdigest()[:10])
         for aid,x in r['turmas'][g]['atividades'].items():
             t,u=x['titulo'],x['unidade'];k=(g,t,u);prev=old.get(k)
             cat=None if prev else excluded(t)
-            if cat:continue
+            if cat and not todas_fechadas:continue
             status=prev['status_anterior'] if prev else ('resposta_recuperada_reportada' if x.get('estado')=='parcial' else x.get('estado','pendente'))
-            rows.append({'turma':g,'atividade':t,'unidade':u,'id_atividade':aid,'escopo':'individual','status_adalove':status,'links_reportados':prev['links_reportados_anteriormente'] if prev else x.get('links',0)})
+            category='individual' if not todas_fechadas else ('beecrowd_ou_programacao' if 'beecrowd' in norm(g+' '+t) or 'pensamento computacional' in norm(g) else 'coletivo_ou_ambiguo' if excluded(t)=='excluido_coletivo_ou_ambiguo' else 'individual_ou_nao_classificado')
+            links=prev['links_reportados_anteriormente'] if prev else x.get('links',0)
+            if todas_fechadas:
+                m=metadata.get((g,t+' [unidade '+u+']'),{})
+                links=len(set(m.get('links',[]))) if m else links
+                if m.get('textos'):status='resposta_recuperada_reportada'
+            rows.append({'turma':g,'atividade':t,'unidade':u,'id_atividade':prev['id_atividade'] if prev else aid,'escopo':category,'status_adalove':status,'links_reportados':links})
     return {'versao':'2.0','atividades':rows,'modulos':{g:modules[g] for g in {a['turma'] for a in rows}}}
 
 def safe_tree(root):
     for p in (root/'acervo',root/'revisao'):
         if p.is_symlink() or any(x.is_symlink() for x in p.rglob('*')):raise ValueError('Symlink em área privada')
 
-def consolidate(root,raw,b):
-    safe_tree(root);scope=scope_from(raw,b)
+def check_retention(previous,candidate):
+    """Reject a replacement report that loses a known activity, file or link."""
+    old=baseline_index(previous);new=baseline_index(candidate)
+    if old.keys()-new.keys():raise ValueError('Regressão: atividades anteriores ausentes; relatório preservado')
+    for k,a in old.items():
+        n=new[k]
+        files=lambda x:{(f['caminho'],f['sha256']) for f in x.get('arquivos',[])}
+        if files(a)-files(n):raise ValueError('Regressão: arquivos anteriores ausentes ou divergentes; relatório preservado')
+        links=lambda x:{l['id'] for l in x.get('links',[])}
+        if links(a)-links(n):raise ValueError('Regressão: links anteriores ausentes; relatório preservado')
+        verified=lambda x:{l['id'] for l in x.get('links',[]) if l.get('estado')=='verificado_localmente'}
+        if verified(a)-verified(n):raise ValueError('Regressão: links verificados anteriormente perderam verificação')
+
+def consolidate(root,raw,b,todas_fechadas=False):
+    safe_tree(root);scope=scope_from(raw,b,todas_fechadas)
     temp=Path(tempfile.mkdtemp(prefix='snapshot-',dir=root/'revisao'));stage=temp/'resultado'
     try:
         report=organizar.build(raw,stage,scope)
         if report['resumo']['erros_integridade_ou_metadados']:raise ValueError('Falhas de integridade/metadados: snapshot rejeitado')
+        check_retention(b,report)
+        previous=root/'revisao'/'relatorio-consolidacao.json'
+        if previous.exists():check_retention(read(previous),report)
         files=[(p,root/p.relative_to(stage)) for p in (stage/'acervo').rglob('*') if p.is_file()]
         # Preflight entire merge. Existing README files from v1 are preserved.
         for p,out in files:
@@ -138,7 +168,7 @@ async def collect(a,b):
         if a.chromium:opts['executable_path']=a.chromium
         ctx=await pw.chromium.launch_persistent_context(str(profile),**opts)
         try:
-            page=await ctx.new_page();c=Incremental(page,archive,a.origem/'relatorio-autonomo.json',baseline_data=b)
+            page=await ctx.new_page();c=Incremental(page,archive,a.origem/'relatorio-autonomo.json',baseline_data=b,todas_fechadas=a.todas_fechadas)
             await page.goto(START,wait_until='domcontentloaded');print('Faça login se necessário. Somente turmas fechadas serão selecionadas.',flush=True)
             async def ready():return urlsplit(page.url).hostname==HOST and bool(await unique_visible(page.locator(SEL)))
             if not await wait_for(ready,600):raise SafetyStop('Seletor não confirmado')
@@ -149,7 +179,7 @@ async def collect(a,b):
         finally:await ctx.close()
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('modo',choices=['atualizar','consolidar']);p.add_argument('--origem',type=Path,default=Path.home()/'inteli-academic-portfolio-autonomo');p.add_argument('--perfil',type=Path,default=Path.home()/'.adalove-acervo/perfil');p.add_argument('--chromium');p.add_argument('--token',action='store_true');p.add_argument('--sem-externos',action='store_true');a=p.parse_args();a.origem=a.origem.expanduser().resolve();a.perfil=a.perfil.expanduser().resolve()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('modo',choices=['atualizar','consolidar']);p.add_argument('--origem',type=Path,default=Path.home()/'inteli-academic-portfolio-autonomo');p.add_argument('--perfil',type=Path,default=Path.home()/'.adalove-acervo/perfil');p.add_argument('--chromium');p.add_argument('--token',action='store_true');p.add_argument('--sem-externos',action='store_true');p.add_argument('--todas-fechadas',action='store_true',help='Inclui todas as categorias das turmas fechadas; acervo exclusivamente privado');a=p.parse_args();a.origem=a.origem.expanduser().resolve();a.perfil=a.perfil.expanduser().resolve()
     for x,y in [(ROOT,a.origem),(ROOT,a.perfil),(a.origem,a.perfil)]:
         if x==y or x in y.parents or y in x.parents:raise SystemExit('Origem, perfil e repositório devem estar separados')
     safe_tree(ROOT);(ROOT/'revisao').mkdir(exist_ok=True);b=baseline(ROOT)
@@ -158,7 +188,7 @@ def main():
     except FileExistsError:raise SystemExit('Atualização em curso ou lock antigo; confira antes de remover manualmente')
     try:
         if a.modo=='atualizar':asyncio.run(collect(a,b))
-        consolidate(ROOT,a.origem,b)
+        consolidate(ROOT,a.origem,b,a.todas_fechadas)
     except Exception as e:print('INTERROMPIDO:',type(e).__name__,str(e) if isinstance(e,(ValueError,SafetyStop)) else 'consulte os relatórios locais');raise SystemExit(1)
     finally:os.close(fd);lock.unlink(missing_ok=True)
 if __name__=='__main__':main()

@@ -1,7 +1,7 @@
 import unittest,tempfile,hashlib,json,sys
 from pathlib import Path
 from acervo import Archive,dump,key,digest
-from atualizar import excluded,scope_from,consolidate,Incremental,baseline
+from atualizar import excluded,scope_from,consolidate,Incremental,baseline,check_retention
 from coletar_fechadas import ICON,eligible
 from promover import promote
 from gitlab import parse_link,Pending
@@ -32,6 +32,13 @@ class Test(unittest.TestCase):
   r=consolidate(self.root,self.raw,self.b);f=self.root/r['atividades'][0]['arquivos'][0]['caminho'];f.write_bytes(b'changed');self.assertRaises(ValueError,consolidate,self.root,self.raw,self.b);self.assertEqual(f.read_bytes(),b'changed')
  def test_promote(self):
   r=consolidate(self.root,self.raw,self.b);rel=r['atividades'][0]['arquivos'][0]['caminho'];self.assertRaises(ValueError,promote,self.root,rel,False);dest=promote(self.root,rel,True);self.assertEqual(digest(self.root/dest),r['atividades'][0]['arquivos'][0]['sha256'])
+ def test_full_closed_scope(self):
+  r=consolidate(self.root,self.raw,self.b,True);self.assertEqual(len(r['atividades']),3);self.assertEqual(r['resumo']['arquivos_copiados'],3);self.assertEqual(set(r['escopo']),{'individual_ou_nao_classificado','coletivo_ou_ambiguo','beecrowd_ou_programacao'});self.assertTrue(all(not a['publicacao_autorizada'] for a in r['atividades']))
+  c=Incremental(None,self.a,self.raw/'relatorio-autonomo.json',baseline_data=self.b,todas_fechadas=True);self.assertTrue(c.class_policy({'nome':'Aprimoramento de Pensamento Computacional'}));self.assertEqual(c.activity_policy(self.group,{'title':'ART 1','unit':'01'},{'estado':'pendente'}),'collect')
+ def test_no_regression(self):
+  before=consolidate(self.root,self.raw,self.b);p=self.root/'revisao'/'relatorio-consolidacao.json';old=p.read_bytes();self.records.clear();self.add('Outro exercício','09',b'novo');self.save();self.assertRaisesRegex(ValueError,'Regressão',consolidate,self.root,self.raw,self.b);self.assertEqual(p.read_bytes(),old)
+ def test_no_file_regression(self):
+  before=consolidate(self.root,self.raw,self.b);after=json.loads(json.dumps(before));after['atividades'][0]['arquivos']=[];self.assertRaisesRegex(ValueError,'Regressão',check_retention,before,after)
  def test_gitlab(self):
   self.assertEqual(parse_link('https://git.inteli.edu.br/a/b')[0],'a/b');self.assertRaises(Pending,parse_link,'https://example.org/a/b')
 if __name__=='__main__':unittest.main()

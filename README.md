@@ -33,3 +33,13 @@ Ao atualizar uma instalação existente, a baseline privada preserva as atividad
 ## Publicação
 
 O repositório público contém a infraestrutura e a documentação; o acervo e relatórios locais são excluídos. A área `portfolio/` é inicialmente apenas um README. Para promover um arquivo específico já revisado e autorizado, execute `python3 pipeline/promover.py acervo/<caminho-do-arquivo> --confirmo-autoria-e-divulgacao`, confira o conteúdo e adicione somente o arquivo promovido e `portfolio/manifest.json` ao Git. O manifesto vincula o arquivo publicável ao SHA-256 consolidado. Antes de publicar trabalhos, verifique autorização institucional, direitos de terceiros e dados pessoais. O pipeline não publica automaticamente. CI executa apenas testes offline, nunca autenticação acadêmica ou coleta.
+
+## Coleta ampliada de turmas fechadas (experimental)
+
+Para incluir também atividades coletivas/ambíguas, Beecrowd e turmas de pensamento computacional no **acervo privado**, execute:
+
+```bash
+.venv/bin/python pipeline/atualizar.py atualizar --token --todas-fechadas
+```
+
+O modo ampliado tenta novamente pendências e inclui todas as categorias das turmas fechadas confirmadas; não acessa turmas abertas e não comprova participação, conclusão ou autoria por título. Atividades sem material permanecem pendentes. Para reconsolidar com o mesmo escopo use `consolidar --todas-fechadas`. Nenhuma publicação é automática. A consolidação rejeita regressões de atividades, arquivos e links em relação à baseline e ao último relatório local; não restaura material ausente por si só.
