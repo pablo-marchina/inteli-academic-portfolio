@@ -3,6 +3,7 @@
 import argparse, hashlib, json, os, re, shutil, tempfile
 from pathlib import Path
 from acervo import read, dump, digest
+from catalogo import public_path
 ROOT=Path(__file__).resolve().parent.parent
 
 def promote(root,relative,confirmed):
@@ -14,7 +15,7 @@ def promote(root,relative,confirmed):
     report=read(root/'revisao'/'relatorio-consolidacao.json');entries=[f for a in report['atividades'] for f in a['arquivos'] if f['caminho']==rel.as_posix()]
     if len(entries)!=1 or entries[0]['sha256']!=digest(src):raise ValueError('Arquivo fora do catálogo ou hash divergente')
     # Strip original name, which may contain personal names; use deterministic neutral label.
-    outrel=Path('portfolio')/rel.parts[1]/rel.parts[2]/rel.parts[3]/(entries[0]['sha256'][:16]+src.suffix.lower())
+    outrel=public_path(rel,entries[0]['sha256'])
     if not re.fullmatch(r'\.[a-z0-9]{1,12}',src.suffix.lower()):raise ValueError('Extensão inválida')
     out=root/outrel;manifest=root/'portfolio'/'manifest.json'
     if manifest.is_symlink() or any(p.is_symlink() for p in (out,*out.parents) if p!=root.parent):raise ValueError('Symlink rejeitado')
