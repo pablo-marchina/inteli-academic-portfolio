@@ -37,7 +37,7 @@ def build(source,dest,scope,init_git=False):
  source=source.expanduser().resolve();dest=dest.expanduser().resolve()
  if not source.is_dir() or not (source/'atividades').is_dir():raise ValueError('Acervo original não localizado')
  if dest.exists() or dest.is_relative_to(source) or source.is_relative_to(dest):raise ValueError('Destino deve ser novo e separado da origem')
- rows=scope['atividades']; allowed={key(a):a for a in rows if a['escopo']=='individual'}
+ rows=scope['atividades']; categories={'individual','individual_ou_nao_classificado','coletivo_ou_ambiguo','beecrowd_ou_programacao'}; allowed={key(a):a for a in rows if a['escopo'] in categories}
  if not allowed or len({key(a) for a in rows})!=len(rows) or any(a['turma'] not in modules for a in allowed.values()):raise ValueError('Escopo inválido ou vazio')
  if any(not re.fullmatch(r'[a-z0-9-]+',m) for m in modules.values()) or len(set(modules.values()))!=len(modules):raise ValueError('Mapeamento de módulos inválido')
  found=defaultdict(list); ignored=0; metadata_errors=0
@@ -52,7 +52,7 @@ def build(source,dest,scope,init_git=False):
  allhash=defaultdict(list)
  try:
   for a in allowed.values():
-   record={'id_atividade':a['id_atividade'],'atividade':a['atividade'],'turma':a['turma'],'unidade':a['unidade'],'status_anterior':a['status_adalove'],'links_reportados_anteriormente':a['links_reportados'],'arquivos':[],'links':[],'erros':[],'autoria_homologada':False,'publicacao_autorizada':False}
+   record={'id_atividade':a['id_atividade'],'atividade':a['atividade'],'turma':a['turma'],'unidade':a['unidade'],'categoria_provisoria':a['escopo'],'status_anterior':a['status_adalove'],'links_reportados_anteriormente':a['links_reportados'],'arquivos':[],'links':[],'erros':[],'autoria_homologada':False,'publicacao_autorizada':False}
    report['atividades'].append(record); matches=found[key(a)]
    if not matches and a['status_adalove']!='resposta_recuperada_reportada':
     record['estado']='sem_material_recuperado';continue
