@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 06 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 Lista com explicações sobre escopo, truthiness, switch, arrays, herança, sobrescrita e correção de funções.
@@ -13,6 +12,7 @@ Lista com explicações sobre escopo, truthiness, switch, arrays, herança, sobr
 
 **Evidência e limites:** Documento Markdown com exemplos e respostas; correção e execução não verificadas.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

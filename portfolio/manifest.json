@@ -186,5 +186,50 @@
     "portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/arquivo-compactado-b0111198660dab33.zip": "portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/competicao-preditiva-kaggle-b0111198660dab33.zip",
     "portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/registro-daa0eac8ca79232e.txt": "portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/referencias-entrega-daa0eac8ca79232e.txt"
   },
-  "derivados": {}
+  "derivados": {
+    "portfolio/01-jogos-digitais/unidade-02/atividade-ponderada-em-sala-04875071e3/codigo-fonte/ponderada_votos.js": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-02/atividade-ponderada-em-sala-04875071e3/classificacao-eleitores-javascript-7973092363be4d50.zip",
+      "membro": "ponderada_sem2_aula1-aadc030d3d52f753b6c78ebd2b3821e35e88ac10-aadc030d3d52f753b6c78ebd2b3821e35e88ac10/ponderada_votos.js"
+    },
+    "portfolio/01-jogos-digitais/unidade-01/projeto-individual-parte-1-exercitando-as-tecnologias-a-serem-utilizad-7874efe43c/codigo-fonte/exercicio_peixe/index.html": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-01/projeto-individual-parte-1-exercitando-as-tecnologias-a-serem-utilizad-7874efe43c/exercicio-peixe-phaser-2116a200481c8e1d.zip",
+      "membro": "repositorio_individual-6a49c95e16cae4068cba47b960e352db5d9af6f8-6a49c95e16cae4068cba47b960e352db5d9af6f8/exercicio_peixe/index.html"
+    },
+    "portfolio/01-jogos-digitais/unidade-01/projeto-individual-parte-1-exercitando-as-tecnologias-a-serem-utilizad-7874efe43c/codigo-fonte/exercicio_peixe/peixe.js": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-01/projeto-individual-parte-1-exercitando-as-tecnologias-a-serem-utilizad-7874efe43c/exercicio-peixe-phaser-2116a200481c8e1d.zip",
+      "membro": "repositorio_individual-6a49c95e16cae4068cba47b960e352db5d9af6f8-6a49c95e16cae4068cba47b960e352db5d9af6f8/exercicio_peixe/peixe.js"
+    },
+    "portfolio/01-jogos-digitais/unidade-02/projeto-individual-parte-2-exercitando-logica-de-programacao-01e105dfd1/codigo-fonte/exercicio_passaro/index.html": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-02/projeto-individual-parte-2-exercitando-logica-de-programacao-01e105dfd1/exercicio-passaro-phaser-8ce259be0efc8986.zip",
+      "membro": "ponderada_sem2-977357a80cf64027d525ecbd5743ce58e955c1d9-977357a80cf64027d525ecbd5743ce58e955c1d9/exercicio_passaro/index.html"
+    },
+    "portfolio/01-jogos-digitais/unidade-03/projeto-individual-parte-3-controles-e-colisoes-ef3af4d629/codigo-fonte/exercicio_alien/index.html": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-03/projeto-individual-parte-3-controles-e-colisoes-ef3af4d629/jogo-alien-e19dcf0aec5cc2db.zip",
+      "membro": "ponderada_sem3-e4ac774472e78da9bc9847cd034675ef7bba221c-e4ac774472e78da9bc9847cd034675ef7bba221c/exercicio_alien/index.html"
+    },
+    "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/codigo-fonte/public/index.html": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/hard-trial-jogo-b2b84c6ce1a7426d.zip",
+      "membro": "ponderada_sem4-e234507d1099e1331cbf66ff9589c41d822321c1-e234507d1099e1331cbf66ff9589c41d822321c1/public/index.html"
+    },
+    "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/codigo-fonte/public/config.js": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/hard-trial-jogo-b2b84c6ce1a7426d.zip",
+      "membro": "ponderada_sem4-e234507d1099e1331cbf66ff9589c41d822321c1-e234507d1099e1331cbf66ff9589c41d822321c1/public/config.js"
+    },
+    "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/codigo-fonte/public/TelaInicial.js": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/hard-trial-jogo-b2b84c6ce1a7426d.zip",
+      "membro": "ponderada_sem4-e234507d1099e1331cbf66ff9589c41d822321c1-e234507d1099e1331cbf66ff9589c41d822321c1/public/TelaInicial.js"
+    },
+    "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/codigo-fonte/public/TelaJogo.js": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/hard-trial-jogo-b2b84c6ce1a7426d.zip",
+      "membro": "ponderada_sem4-e234507d1099e1331cbf66ff9589c41d822321c1-e234507d1099e1331cbf66ff9589c41d822321c1/public/TelaJogo.js"
+    },
+    "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/codigo-fonte/public/TelaGameOver.js": {
+      "arquivo": "portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/hard-trial-jogo-b2b84c6ce1a7426d.zip",
+      "membro": "ponderada_sem4-e234507d1099e1331cbf66ff9589c41d822321c1-e234507d1099e1331cbf66ff9589c41d822321c1/public/TelaGameOver.js"
+    },
+    "portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/codigo-fonte/notebook/FINAL_SUBMISSION_KAGGLE_READY.ipynb": {
+      "arquivo": "portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/competicao-preditiva-kaggle-b0111198660dab33.zip",
+      "membro": "kaggle_semana2_ponderada-0530b1e82f48f858725df24bf044f0c0513eb31d-0530b1e82f48f858725df24bf044f0c0513eb31d/notebook/FINAL_SUBMISSION_KAGGLE_READY.ipynb"
+    }
+  }
 }

@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 05 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 Entrega vinculada ao estudo de design de níveis, com documento editável e versão PDF.
@@ -13,6 +12,7 @@ Entrega vinculada ao estudo de design de níveis, com documento editável e vers
 
 **Evidência e limites:** Arquivos presentes; conteúdo dos documentos ainda não inspecionado.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

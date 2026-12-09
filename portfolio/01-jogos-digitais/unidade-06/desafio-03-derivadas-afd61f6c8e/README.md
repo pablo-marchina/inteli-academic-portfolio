@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 06 · Registro em sala
 
-## Materiais disponíveis
 ## Problema e solução
 
 Desafio de derivadas registrado como feito.
@@ -13,6 +12,7 @@ Desafio de derivadas registrado como feito.
 
 **Evidência e limites:** Somente registro; solução não disponível.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

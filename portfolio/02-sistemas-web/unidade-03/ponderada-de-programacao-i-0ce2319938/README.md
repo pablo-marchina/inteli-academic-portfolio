@@ -4,7 +4,6 @@
 
 **Módulo 2 — Sistemas web** · Unidade 03 · Registro textual
 
-## Materiais disponíveis
 ## Problema e solução
 
 Registro de exercício em sala com referência à atividade e ao repositório.
@@ -13,6 +12,7 @@ Registro de exercício em sala com referência à atividade e ao repositório.
 
 **Evidência e limites:** Somente links na resposta; código não disponível neste portfólio.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

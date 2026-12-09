@@ -4,7 +4,6 @@
 
 **Módulo 2 — Sistemas web** · Unidade 07 · Registro em sala
 
-## Materiais disponíveis
 ## Problema e solução
 
 Desafio registrado como realizado em sala.
@@ -13,6 +12,7 @@ Desafio registrado como realizado em sala.
 
 **Evidência e limites:** Somente registro; solução não disponível.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

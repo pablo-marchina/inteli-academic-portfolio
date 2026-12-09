@@ -4,7 +4,6 @@
 
 **Módulo 2 — Sistemas web** · Unidade 05 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 Registro aponta para branch individual em snapshot de projeto coletivo de sistema de provas. O ZIP inclui documentação, protótipos, imagens e arquivos de equipe.
@@ -13,6 +12,7 @@ Registro aponta para branch individual em snapshot de projeto coletivo de sistem
 
 **Evidência e limites:** Contribuição individual não isolada; não extrair o projeto coletivo integral nem atribuí-lo a uma única pessoa.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

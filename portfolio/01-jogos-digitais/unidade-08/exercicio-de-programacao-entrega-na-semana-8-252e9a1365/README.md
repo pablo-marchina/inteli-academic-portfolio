@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 08 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 Lista comentada com expressões booleanas, loops, análise de crédito e regras de frete.
@@ -13,6 +12,7 @@ Lista comentada com expressões booleanas, loops, análise de crédito e regras 
 
 **Evidência e limites:** Documento Markdown presente; execução e correção não verificadas.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

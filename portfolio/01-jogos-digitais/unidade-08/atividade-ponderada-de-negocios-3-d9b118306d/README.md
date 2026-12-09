@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 08 · Registro textual
 
-## Materiais disponíveis
 ## Problema e solução
 
 Relaciona gestão de riscos ao Scrum e ao projeto Masterclass, relatando KPIs por sprint e playtests.
@@ -13,6 +12,7 @@ Relaciona gestão de riscos ao Scrum e ao projeto Masterclass, relatando KPIs po
 
 **Evidência e limites:** Reflexão disponível; KPIs são metas relatadas, não resultados independentes.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 01 · Registro textual
 
-## Materiais disponíveis
 ## Problema e solução
 
 Explica imersão, ideação, seleção, prototipagem e teste. Propõe matching de caronas por compatibilidade de rotas e horários.
@@ -13,6 +12,7 @@ Explica imersão, ideação, seleção, prototipagem e teste. Propõe matching d
 
 **Evidência e limites:** Proposta conceitual; não há implementação ou teste de usuários demonstrado.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

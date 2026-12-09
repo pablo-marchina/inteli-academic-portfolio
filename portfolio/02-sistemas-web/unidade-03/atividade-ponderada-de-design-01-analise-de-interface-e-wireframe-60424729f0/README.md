@@ -4,7 +4,6 @@
 
 **Módulo 2 — Sistemas web** · Unidade 03 · Registro textual
 
-## Materiais disponíveis
 ## Problema e solução
 
 O registro aponta para a atividade de análise de interface e seu repositório.
@@ -13,6 +12,7 @@ O registro aponta para a atividade de análise de interface e seu repositório.
 
 **Evidência e limites:** Somente links na resposta; artefatos não recuperados neste portfólio.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

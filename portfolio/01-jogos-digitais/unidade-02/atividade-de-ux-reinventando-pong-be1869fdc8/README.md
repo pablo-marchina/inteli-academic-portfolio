@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 02 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 O registro identifica concept art, tela digital e relatório para uma releitura de Pong.
@@ -13,6 +12,7 @@ O registro identifica concept art, tela digital e relatório para uma releitura 
 
 **Evidência e limites:** Três PDFs publicados; correspondência individual com os itens ainda não verificada.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

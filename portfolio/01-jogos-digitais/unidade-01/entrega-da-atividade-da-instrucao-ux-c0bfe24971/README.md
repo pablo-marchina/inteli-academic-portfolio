@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 01 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 O registro identifica duas atividades em sala: controle remoto e Crazy 8.
@@ -13,6 +12,7 @@ O registro identifica duas atividades em sala: controle remoto e Crazy 8.
 
 **Evidência e limites:** Duas imagens anexadas; associação individual e conteúdo visual ainda não conferidos.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

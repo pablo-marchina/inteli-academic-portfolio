@@ -4,7 +4,6 @@
 
 **Módulo 3 — Machine learning** · Unidade 02 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 Registro de entrega de atividade de negócios em PDF.
@@ -13,6 +12,7 @@ Registro de entrega de atividade de negócios em PDF.
 
 **Evidência e limites:** PDF disponível; conteúdo ainda não inspecionado.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

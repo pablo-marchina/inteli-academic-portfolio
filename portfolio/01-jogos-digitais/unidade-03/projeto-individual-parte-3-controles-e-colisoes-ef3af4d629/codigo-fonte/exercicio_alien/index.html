@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício do Alien</title>
+
+    <!-- Biblioteca Phaser (motor do jogo) -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
+
+    <!-- Centraliza a imagem na tela -->
+    <style> body { display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; } </style>
+</head>
+
+<body>
+    <script>
+        //define as dimensões da tela do jogo
+        const larguraJogo = 700;
+        const alturaJogo = 850;
+
+        //configuração inicial do Phaser
+        const config = {
+            type: Phaser.AUTO,
+            width: larguraJogo,
+            height: alturaJogo,
+
+            //ativando a física do jogo
+            physics: {
+                default: 'arcade',
+                arcade: {
+                    gravity: { y: 300 }, //gravidade puxando para baixo
+                    debug: true //mostra caixas de colisão 
+                }
+            },
+            
+            //funções principais do ciclo do jogo
+            scene: {
+                preload: preload,
+                create: create,
+                update: update
+            }
+        };
+
+        //cria o jogo
+        const game = new Phaser.Game(config);
+
+        //criar uma variável
+        var alien;       // jogador
+        var teclado;     // controles
+        var fogo;        // efeito visual do pulo
+        var moeda;       // coletável
+        var pontuacao = 0; // pontos do jogador
+        var placar;      // texto do placar
+        var obstaculos = []; // criando uma lista para conter diversos obstaculos
+        var plataformasQuebraveis = [];
+        
+        //controles do pulo
+        var pulos = 0;
+        var maxPulos = 3;
+
+        //função chamada quando o personagem pousa
+        function pousou() {
+            pulos = 0; //reseta os pulos
+        }
+
+        //carregando os arquivos
+        function preload() {
+            // fundo
+            this.load.image('background', 'assets/espaco.png');
+
+            // personagem
+            this.load.image('player', 'assets/alienigena.png');
+
+            // efeito de foguinho
+            this.load.image('turbo_nave', 'assets/turbo.png');
+
+            // plataforma
+            this.load.image('plataforma_tijolo', 'assets/lua.png');
+
+            // moeda
+            this.load.image('moeda', 'assets/moeda.png');
+
+            this.load.image('planeta', 'assets/planeta.png');
+
+            this.load.image('moeda_rara', 'assets/moeda_rara.png');
+        }
+
+        //criando os objetos
+        function create() {
+            
+            //fundo do jogo
+            this.add.image(larguraJogo/2, alturaJogo/2, 'background');
+
+            //adicionando o foguinho do modo turbo
+            fogo = this.add.sprite(0, 0, 'turbo_nave');
+            fogo.setVisible(false);
+
+            //criando o alienígena e guardando dentro da lista
+            alien = this.physics.add.sprite(larguraJogo/2, 0, 'player');
+            alien.setCollideWorldBounds(true);
+
+            //adicionando moeda
+            moeda = this.physics.add.sprite(larguraJogo/2, 0, 'moeda');
+            moeda.setCollideWorldBounds(true);
+            moeda.setBounce(0.7);
+
+            //adicionando as setas do teclado
+            teclado = this.input.keyboard.createCursorKeys()
+
+            //adicionando plataforma e guardando dentro da lista
+            var luaQuebravel = this.physics.add.staticImage(larguraJogo/2.5, alturaJogo/2.5, 'plataforma_tijolo');
+            luaQuebravel.quebrando = false;
+
+            plataformasQuebraveis.push(luaQuebravel);
+
+            obstaculos.push(
+                this.physics.add.staticImage(larguraJogo/1.3, alturaJogo/1.3, 'planeta')
+            );
+
+            //utilização do for em uma condição sempre verdadeira para garantir a execução das funções
+            //ajustando o tamanho de todos os objetos da lista 
+            for (let i = 0; i < obstaculos.length; i++) {
+                obstaculos[i].setScale(0.1);
+                obstaculos[i].refreshBody(); //necessario pois o phaser não atualiza a hitbox automaticamente após o setScale, sem isso a hitbox fica gigante
+            }
+
+            //adicionando colição de todos os itens da lista com a moeda e o alien
+            for (let i = 0; i < obstaculos.length; i++) {
+                this.physics.add.collider(alien, obstaculos[i], pousou, null, this); //chamando a função do pousou para reniciar ao colidir com o obstaculo
+            }
+
+            for (let i = 0; i < obstaculos.length; i++) {
+                this.physics.add.collider(moeda, obstaculos[i]);
+            }
+
+            for (let i = 0; i < plataformasQuebraveis.length; i++) {
+                plataformasQuebraveis[i].setScale(0.1);
+                plataformasQuebraveis[i].refreshBody();
+            }
+
+            for (let i = 0; i < plataformasQuebraveis.length; i++) {
+                this.physics.add.collider(alien, plataformasQuebraveis[i], pisouPlataforma, null, this);
+                this.physics.add.collider(moeda, plataformasQuebraveis[i]); // opcional mas recomendado
+            }
+
+            // adicionando placar 
+            placar = this.add.text(50, 50, 'Moedas:' + pontuacao, {fontSize:'45px', fill:'#495613'});
+            
+            //quando o Alien encostar na moeda
+            this.physics.add.overlap(alien, moeda, function() {
+
+                moeda.setVisible(false); //moeda fica invisível
+
+                var posicaoMoeda_Y = Phaser.Math.RND.between(50, 650); //sorteia número
+                moeda.setPosition(posicaoMoeda_Y, 100); //ajusta a posição da moeda
+
+                pontuacao += 1; //soma pontuação
+                placar.setText('Moedas: ' + pontuacao); //atualiza texto do placar
+
+                moeda.setVisible(true); //ativa a visão da nova moeda
+            });
+
+        }
+
+        //executa o loop do jogo
+        function update() {
+
+            //quando o alien tiver "preso" no chão, ele renicia a contagem
+            if (alien.body.blocked.down) {
+                pulos = 0;
+            }
+
+            // Movimento para esquerda [ <- ]
+            if (teclado.left.isDown) {
+                alien.setVelocityX(-150);
+            }
+
+            // Movimento para direita [ -> ]
+            else if (teclado.right.isDown) {
+                alien.setVelocityX(150);
+            }
+
+            // Sem movimento horizontal [ x = 0 ]
+            else {
+                alien.setVelocityX(0);
+            }
+
+            // Movimento para cima [ ^ ] (com o movimento de pulo)
+            if (Phaser.Input.Keyboard.JustDown(teclado.up) && pulos < maxPulos) { //quando apertar a tecla e tiver menos pulos feitos do que o limite
+                alien.setVelocityY(-350); //um movimento unico com essa velocidade
+                pulos++; //conta um pulo
+                ativarTurbo();  // liga foguinho
+            }
+
+            // Movimento para baixo [ gravidade em y]
+            else { semTurbo(); }
+
+            //atualiza a posição do foguinho em relação ao alien
+            fogo.setPosition(alien.x, alien.y + alien.height/2);
+        }
+
+        function pisouPlataforma(alien, plataforma) {
+
+            if (plataforma.quebrando) return;
+
+                // só quebra se o jogador estiver apoiado nela
+                if (alien.body.touching.down && plataforma.body.touching.up) {
+
+                    plataforma.quebrando = true;
+
+                let cena = alien.scene;
+
+                cena.time.delayedCall(120, () => {
+                    if (plataforma.active)
+                        plataforma.disableBody(true, true);
+                });
+
+                cena.time.delayedCall(2500, () => {
+                    if (plataforma.scene) {
+                        plataforma.enableBody(false, plataforma.x, plataforma.y, true, true);
+                        plataforma.quebrando = false;
+                    }
+                });
+            }
+        }
+
+    function ativarTurbo() {
+        fogo.setVisible(true);
+    }
+
+    function semTurbo() {
+        fogo.setVisible(false);
+    }
+
+    </script>
+</body>
+</html>

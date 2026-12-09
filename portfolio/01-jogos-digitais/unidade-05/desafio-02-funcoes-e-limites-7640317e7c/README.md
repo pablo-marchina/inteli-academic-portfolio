@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 05 · Registro em sala
 
-## Materiais disponíveis
 ## Problema e solução
 
 Desafio de funções e limites registrado como realizado em aula.
@@ -13,6 +12,7 @@ Desafio de funções e limites registrado como realizado em aula.
 
 **Evidência e limites:** Somente registro; solução não disponível.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

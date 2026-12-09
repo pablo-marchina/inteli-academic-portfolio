@@ -4,7 +4,6 @@
 
 **Módulo 3 — Machine learning** · Unidade 03 · Registro em sala
 
-## Materiais disponíveis
 ## Problema e solução
 
 Atividade de computação registrada como realizada em sala.
@@ -13,6 +12,7 @@ Atividade de computação registrada como realizada em sala.
 
 **Evidência e limites:** Somente registro; solução não disponível.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

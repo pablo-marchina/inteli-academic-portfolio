@@ -4,7 +4,6 @@
 
 **Módulo 2 — Sistemas web** · Unidade 03 · Registro textual
 
-## Materiais disponíveis
 ## Problema e solução
 
 Aplica contexto, sentimentos, necessidades e pedidos a um caso de colaboração em equipe e transparência nas entregas.
@@ -13,6 +12,7 @@ Aplica contexto, sentimentos, necessidades e pedidos a um caso de colaboração 
 
 **Evidência e limites:** Reflexão escrita; não constitui avaliação independente dos envolvidos.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

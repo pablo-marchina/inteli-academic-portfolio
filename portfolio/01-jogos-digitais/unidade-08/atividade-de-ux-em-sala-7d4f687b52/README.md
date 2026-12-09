@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 08 · Registro em sala
 
-## Materiais disponíveis
 ## Problema e solução
 
 Atividade de UX registrada como realizada em sala.
@@ -13,6 +12,7 @@ Atividade de UX registrada como realizada em sala.
 
 **Evidência e limites:** Somente registro; material produzido não disponível.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

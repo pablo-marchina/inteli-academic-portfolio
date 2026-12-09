@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 06 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 Analisa a HUD de Cyberpunk 2077 e descreve prototipagem no Figma, priorização de informações e redução de poluição visual.
@@ -13,6 +12,7 @@ Analisa a HUD de Cyberpunk 2077 e descreve prototipagem no Figma, priorização 
 
 **Evidência e limites:** Reflexão, PDF e imagem disponíveis; não comprova implementação funcional.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

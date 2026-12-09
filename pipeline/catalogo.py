@@ -475,7 +475,7 @@ def render(approved, derived=None):
                 al = [f'# {title(a)}','',f'[← {unit_title(u)}](../README.md) · [Módulo](../../README.md) · [Catálogo](../../../README.md)','',f'**{label}** · {unit_title(u)} · {kind(files)}','','## Materiais disponíveis','','| Arquivo | Tipo |','| --- | --- |']
                 note = NOTES.get(a[-10:])
                 if note:
-                    al[-3:-3] = ['## Problema e solução', '', note[1], '', '**Tecnologias e competências:** ' + note[2], '', '**Evidência e limites:** ' + note[3], '']
+                    al[6:6] = ['## Problema e solução', '', note[1], '', '**Tecnologias e competências:** ' + note[2], '', '**Evidência e limites:** ' + note[3], '']
                 for n,h in files:
                     desc_file = 'Registro de realização em sala (sem entrega anexada neste arquivo)' if h == MARKER or n.startswith('registro-realizacao-') else file_type(n)[1]
                     al.append(f'| [{n}]({n}) | {desc_file} |')

@@ -4,7 +4,6 @@
 
 **Módulo 2 — Sistemas web** · Unidade 07 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 O registro identifica folha de ponderada em sala; o ZIP contém dois PDFs.
@@ -13,6 +12,7 @@ O registro identifica folha de ponderada em sala; o ZIP contém dois PDFs.
 
 **Evidência e limites:** Duas folhas em PDF; não há código identificado no ZIP e os PDFs não foram lidos.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

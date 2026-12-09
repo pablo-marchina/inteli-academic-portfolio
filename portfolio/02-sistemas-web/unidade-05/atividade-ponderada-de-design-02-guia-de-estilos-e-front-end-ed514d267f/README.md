@@ -4,7 +4,6 @@
 
 **Módulo 2 — Sistemas web** · Unidade 05 · Com anexo
 
-## Materiais disponíveis
 ## Problema e solução
 
 Página pessoal com seções de formação, projetos e habilidades, navegação responsiva, abas, animações e validação de campos.
@@ -13,6 +12,7 @@ Página pessoal com seções de formação, projetos e habilidades, navegação 
 
 **Evidência e limites:** HTML identificado no ZIP; o original contém endereço de e-mail e requer revisão antes de republicação descompactada. Guia e vídeo mencionados, não conferidos.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

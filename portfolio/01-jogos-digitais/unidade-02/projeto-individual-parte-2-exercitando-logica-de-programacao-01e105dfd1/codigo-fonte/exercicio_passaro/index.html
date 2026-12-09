@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
+    <title>Exercício do Pássaro</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<script>
+
+    var config = { //Configurações do jogo
+        type: Phaser.AUTO,  //Mostra ao navegador qual renderizador escolher
+        width: 800, //Define largura da tela do jogo
+        height: 600, //Define altura da tela do jogo
+
+        scene: { //Funções a serem executadas
+            preload: preload, 
+            create: create,
+            update: update
+        }
+    };
+
+    var game = new Phaser.Game(config); //Criando a instância do jogo com as configurações definidas antes
+
+    var passarinho; //Criando a variável passarinho
+
+    function preload() { //Carregar os recursos do jogo
+        this.load.image('bg', 'assets/bg_space.png'); //Carregando a imagem da tela de fundo
+        this.load.spritesheet('bird', 'assets/bird-purple.png', {frameWidth: 75, frameHeight: 75}) //Carregando a imagem do pássaro em formato de spiresheet
+    }
+
+    function create() { //Criar os elementos do jogo
+        this.add.image(400, 300, 'bg').setScale(1.2); //Criando a imagem 'bg' e definindo o seu tamnho e onde aparecer na tela
+        passarinho = this.add.sprite(100, 300, 'bird').setScale(1.3); //Criando a imagem do pássaro e a definindo como variavél passarinho e seu tamanho e onde aparecer na tela
+
+        //Estados de movimento do pássaro
+        passarinho.down = true;
+        passarinho.up = false;
+        passarinho.right = true;
+        passarinho.left = false;
+        
+        this.anims.create({ //Comando para configurar a animação
+            key: 'fly', //Car nome a animação
+            frames: this.anims.generateFrameNumbers('bird', { start:0, end: 7 }), //Mostrando quais são os frames da nossa animação
+            repeat: -1 //Definindo a framerate como contínua
+        });
+
+        passarinho.anims.play('fly', true); //Inicar a animação
+    }
+
+
+
+    function update() { //Comandos de atualização constante
+
+    //A lógica é: o pássaro anda em diagonal a 5 pixeis no eixo x e y até o limite definido
+    // do eixo x e y, quando chega no limite ele inverte o sentido do movimento
+
+    // loop apenas para o eixo Y, a lógica do loop é, o for é executado 5 vezesa a cada update, mas é
+    // executado tudo de uma vez, ou seja, ele anda os mesmos 5 pixeis que o horizontal, fazendo ele
+    // ir na diagonal
+        for (var i = 0; i < 5; i++) {
+
+            if (passarinho.down === true && passarinho.y < 550){ 
+            passarinho.y += 1;
+            }
+
+            if (passarinho.y >= 550){
+            passarinho.down = false;
+            passarinho.up = true;
+            }
+
+            if (passarinho.up === true && passarinho.y > 50){
+            passarinho.y -= 1;
+            }
+
+            if (passarinho.y <= 50){
+            passarinho.down = true;
+            passarinho.up = false;
+            }
+        }
+
+        if (passarinho.right === true && passarinho.x <750){
+        passarinho.x += 5
+        };
+
+        if (passarinho.x >= 750){
+            passarinho.right = false;
+            passarinho.left = true;
+            passarinho.setFlip(true, false);
+        };
+
+        if (passarinho.x > 50 && passarinho.left === true){
+            passarinho.x -= 5
+        };
+
+        if (passarinho.x <= 50){
+            passarinho.right = true;
+            passarinho.left = false;
+            passarinho.setFlip(false, false);
+        };
+    }
+
+</script>
+
+</body>
+</html>

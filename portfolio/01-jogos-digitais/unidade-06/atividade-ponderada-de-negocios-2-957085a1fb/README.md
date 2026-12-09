@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 06 · Registro textual
 
-## Materiais disponíveis
 ## Problema e solução
 
 Discute não clientes, matriz ERRC e exemplos de diferenciação empresarial, incluindo Embraer e TOTVS.
@@ -13,6 +12,7 @@ Discute não clientes, matriz ERRC e exemplos de diferenciação empresarial, in
 
 **Evidência e limites:** Análise escrita; dados comerciais citados não foram verificados.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 04 · Registro textual
 
-## Materiais disponíveis
 ## Problema e solução
 
 Reflexão escrita sobre desigualdade de oportunidades e a possibilidade de ampliar acesso por meio da tecnologia.
@@ -13,6 +12,7 @@ Reflexão escrita sobre desigualdade de oportunidades e a possibilidade de ampli
 
 **Evidência e limites:** Texto disponível; estatísticas citadas não foram verificadas nesta auditoria.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |

@@ -4,7 +4,6 @@
 
 **Módulo 1 — Jogos digitais** · Unidade 08 · Registro em sala
 
-## Materiais disponíveis
 ## Problema e solução
 
 Desafio de dinâmica registrado como realizado em sala.
@@ -13,6 +12,7 @@ Desafio de dinâmica registrado como realizado em sala.
 
 **Evidência e limites:** Somente registro; solução não disponível.
 
+## Materiais disponíveis
 
 | Arquivo | Tipo |
 | --- | --- |
