@@ -1,5 +1,15 @@
 # Inteli — Academic Portfolio
 
+Academic work and individual technical artifacts developed throughout the undergraduate program at Inteli, organized by module, activity and evidence type.
+
+**Explore:** [activity catalog](portfolio/README.md) · [publication and collection documentation](docs/coleta-e-publicacao.md) · [artifact manifest](portfolio/manifest.json).
+
+**Technical focus:** programming fundamentals, web development, mathematics, machine learning, reproducible artifact organization and provenance. The catalog distinguishes submitted files from attendance records and does not certify authorship, grades or complete coverage. Public materials must remain subject to authorization and privacy review.
+
+---
+
+# Inteli — Academic Portfolio
+
 Portfólio acadêmico de Pablo Marchina no Inteli — Instituto de Tecnologia e Liderança. Reúne atividades, exercícios e produções desenvolvidos ao longo da graduação, organizados por módulo e unidade.
 
 [**Explorar todas as atividades →**](portfolio/README.md)
