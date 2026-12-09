@@ -4,7 +4,7 @@
 
 Navegue por módulo, unidade e atividade. Os nomes dos arquivos indicam o formato; o identificador curto preserva a rastreabilidade.
 
-**38 atividades catalogadas · 61 arquivos · 11 registros apenas de realização em sala.**
+**38 atividades catalogadas · 61 arquivos · 14 registros apenas de realização em sala.**
 
 | Módulo | Período | Atividades | Arquivos |
 | --- | --- | ---: | ---: |

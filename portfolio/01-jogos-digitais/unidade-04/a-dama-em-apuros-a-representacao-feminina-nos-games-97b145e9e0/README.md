@@ -5,9 +5,17 @@
 **Módulo 1 — Jogos digitais** · Unidade 04 · Registro textual
 
 ## Materiais disponíveis
+## Problema e solução
+
+Reflexão escrita sobre desigualdade de oportunidades e a possibilidade de ampliar acesso por meio da tecnologia.
+
+**Tecnologias e competências:** Análise crítica e comunicação escrita.
+
+**Evidência e limites:** Texto disponível; estatísticas citadas não foram verificadas nesta auditoria.
+
 
 | Arquivo | Tipo |
 | --- | --- |
-| [registro-17e27fbd7af82b10.txt](registro-17e27fbd7af82b10.txt) | Registro textual |
+| [resposta-academica-17e27fbd7af82b10.txt](resposta-academica-17e27fbd7af82b10.txt) | Registro textual |
 
 Os arquivos são preservados como publicados; os nomes descrevem o formato, não uma validação do conteúdo ou da versão original. Os hashes completos constam no [manifesto](../../../manifest.json).

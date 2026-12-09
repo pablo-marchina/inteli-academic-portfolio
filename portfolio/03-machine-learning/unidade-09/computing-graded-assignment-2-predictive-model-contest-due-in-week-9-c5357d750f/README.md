@@ -5,10 +5,18 @@
 **Módulo 3 — Machine learning** · Unidade 09 · Com anexo
 
 ## Materiais disponíveis
+## Problema e solução
+
+Notebook de competição Kaggle prevê classes A/D/H, combina regressão logística com gradient boosting e implementa verificações de hashes, versões e probabilidades.
+
+**Tecnologias e competências:** Python, NumPy, pandas, scikit-learn, engenharia de atributos, soft labels e ensemble.
+
+**Evidência e limites:** Notebook e CSVs presentes; o código declara 3.419 linhas de treino e 1.725 de teste. Não foram reexecutados nem confirmados posição, score ou regras de uso dos dados.
+
 
 | Arquivo | Tipo |
 | --- | --- |
-| [arquivo-compactado-b0111198660dab33.zip](arquivo-compactado-b0111198660dab33.zip) | Arquivo compactado |
-| [registro-daa0eac8ca79232e.txt](registro-daa0eac8ca79232e.txt) | Registro textual |
+| [competicao-preditiva-kaggle-b0111198660dab33.zip](competicao-preditiva-kaggle-b0111198660dab33.zip) | Arquivo compactado |
+| [referencias-entrega-daa0eac8ca79232e.txt](referencias-entrega-daa0eac8ca79232e.txt) | Registro textual |
 
 Os arquivos são preservados como publicados; os nomes descrevem o formato, não uma validação do conteúdo ou da versão original. Os hashes completos constam no [manifesto](../../../manifest.json).

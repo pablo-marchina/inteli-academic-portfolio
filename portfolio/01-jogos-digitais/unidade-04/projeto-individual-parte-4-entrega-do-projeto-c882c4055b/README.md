@@ -5,10 +5,18 @@
 **Módulo 1 — Jogos digitais** · Unidade 04 · Com anexo
 
 ## Materiais disponíveis
+## Problema e solução
+
+Jogo de sobrevivência com plataformas flutuantes, inimigos e movimentação lateral e salto. O ZIP contém cenas inicial, jogo e game over, configuração e sprites.
+
+**Tecnologias e competências:** JavaScript, HTML, Phaser, arquitetura por cenas e recursos 2D.
+
+**Evidência e limites:** Código e assets presentes. A entrega relata dificuldade com spritesheets; sem teste de execução ou nota verificada.
+
 
 | Arquivo | Tipo |
 | --- | --- |
-| [arquivo-compactado-b2b84c6ce1a7426d.zip](arquivo-compactado-b2b84c6ce1a7426d.zip) | Arquivo compactado |
-| [registro-ee6accedc8ae02fd.txt](registro-ee6accedc8ae02fd.txt) | Registro textual |
+| [hard-trial-jogo-b2b84c6ce1a7426d.zip](hard-trial-jogo-b2b84c6ce1a7426d.zip) | Arquivo compactado |
+| [resposta-academica-ee6accedc8ae02fd.txt](resposta-academica-ee6accedc8ae02fd.txt) | Registro textual |
 
 Os arquivos são preservados como publicados; os nomes descrevem o formato, não uma validação do conteúdo ou da versão original. Os hashes completos constam no [manifesto](../../../manifest.json).

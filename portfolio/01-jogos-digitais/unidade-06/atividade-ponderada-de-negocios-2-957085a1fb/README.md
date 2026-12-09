@@ -5,9 +5,17 @@
 **Módulo 1 — Jogos digitais** · Unidade 06 · Registro textual
 
 ## Materiais disponíveis
+## Problema e solução
+
+Discute não clientes, matriz ERRC e exemplos de diferenciação empresarial, incluindo Embraer e TOTVS.
+
+**Tecnologias e competências:** Estratégia competitiva, ERRC e proposta de valor.
+
+**Evidência e limites:** Análise escrita; dados comerciais citados não foram verificados.
+
 
 | Arquivo | Tipo |
 | --- | --- |
-| [registro-5fa8e19addc81700.txt](registro-5fa8e19addc81700.txt) | Registro textual |
+| [resposta-academica-5fa8e19addc81700.txt](resposta-academica-5fa8e19addc81700.txt) | Registro textual |
 
 Os arquivos são preservados como publicados; os nomes descrevem o formato, não uma validação do conteúdo ou da versão original. Os hashes completos constam no [manifesto](../../../manifest.json).

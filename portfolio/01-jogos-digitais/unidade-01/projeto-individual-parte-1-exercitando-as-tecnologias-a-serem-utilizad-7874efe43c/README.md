@@ -5,11 +5,19 @@
 **Módulo 1 — Jogos digitais** · Unidade 01 · Com anexo
 
 ## Materiais disponíveis
+## Problema e solução
+
+Entrega inicial de programação de jogos; o ZIP contém index.html, peixe.js, Phaser e imagens.
+
+**Tecnologias e competências:** JavaScript, HTML e Phaser (estrutura do ZIP).
+
+**Evidência e limites:** Arquivos do exercício presentes; execução não verificada.
+
 
 | Arquivo | Tipo |
 | --- | --- |
-| [arquivo-compactado-2116a200481c8e1d.zip](arquivo-compactado-2116a200481c8e1d.zip) | Arquivo compactado |
-| [imagem-c0ddcb52b82c315d.jpeg](imagem-c0ddcb52b82c315d.jpeg) | Imagem |
-| [registro-23c37ff22931782c.txt](registro-23c37ff22931782c.txt) | Registro textual |
+| [exercicio-peixe-phaser-2116a200481c8e1d.zip](exercicio-peixe-phaser-2116a200481c8e1d.zip) | Arquivo compactado |
+| [referencias-entrega-23c37ff22931782c.txt](referencias-entrega-23c37ff22931782c.txt) | Registro textual |
+| [registro-visual-exercicio-peixe-c0ddcb52b82c315d.jpeg](registro-visual-exercicio-peixe-c0ddcb52b82c315d.jpeg) | Imagem |
 
 Os arquivos são preservados como publicados; os nomes descrevem o formato, não uma validação do conteúdo ou da versão original. Os hashes completos constam no [manifesto](../../../manifest.json).

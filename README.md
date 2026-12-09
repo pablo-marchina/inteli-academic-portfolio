@@ -12,12 +12,14 @@ Portfólio acadêmico de Pablo Marchina no Inteli — Instituto de Tecnologia e 
 | [02 — Sistemas web](portfolio/02-sistemas-web/README.md) | 2026.1B | Programação web, design, matemática e negócios |
 | [03 — Machine learning](portfolio/03-machine-learning/README.md) | 2026.2A | Aprendizado de máquina e negócios |
 
-## Explore por atividade
+## Produções técnicas em destaque
 
-- [Projeto individual de jogos — parte 4](portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/README.md)
-- [Design: guia de estilos e front-end](portfolio/02-sistemas-web/unidade-05/atividade-ponderada-de-design-02-guia-de-estilos-e-front-end-ed514d267f/README.md)
-- [Programação web — ponderada III](portfolio/02-sistemas-web/unidade-07/ponderada-de-programacao-iii-f6059292e7/README.md)
-- [Machine learning — predictive model contest](portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/README.md)
+- [Hard Trial — jogo 2D em JavaScript/Phaser](portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/README.md)
+- [Portfólio front-end — HTML, CSS e JavaScript](portfolio/02-sistemas-web/unidade-05/atividade-ponderada-de-design-02-guia-de-estilos-e-front-end-ed514d267f/README.md)
+- [Exercício do pássaro — animação e lógica em Phaser](portfolio/01-jogos-digitais/unidade-02/projeto-individual-parte-2-exercitando-logica-de-programacao-01e105dfd1/README.md)
+- [Predição probabilística de partidas — notebook de competição Kaggle](portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/README.md)
+
+A seleção prioriza código inspecionável, complexidade técnica e evidência disponível; desempenho, notas e execução ainda não foram confirmados.
 
 ## Sobre o acervo
 

@@ -5,9 +5,17 @@
 **Módulo 2 — Sistemas web** · Unidade 03 · Registro textual
 
 ## Materiais disponíveis
+## Problema e solução
+
+O registro aponta para a atividade de análise de interface e seu repositório.
+
+**Tecnologias e competências:** Design de interface e wireframes.
+
+**Evidência e limites:** Somente links na resposta; artefatos não recuperados neste portfólio.
+
 
 | Arquivo | Tipo |
 | --- | --- |
-| [registro-181338ca6484b1f1.txt](registro-181338ca6484b1f1.txt) | Registro textual |
+| [referencias-entrega-181338ca6484b1f1.txt](referencias-entrega-181338ca6484b1f1.txt) | Registro textual |
 
 Os arquivos são preservados como publicados; os nomes descrevem o formato, não uma validação do conteúdo ou da versão original. Os hashes completos constam no [manifesto](../../../manifest.json).

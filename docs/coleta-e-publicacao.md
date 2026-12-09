@@ -47,3 +47,7 @@ O modo ampliado tenta novamente pendências e inclui todas as categorias das tur
 ## Atualizar a navegação
 
 Os nomes públicos são normalizados por módulo e tipo de arquivo; os identificadores de atividade e de conteúdo permanecem para evitar colisões. Após promover novos arquivos, execute `make catalogo`, revise os índices gerados, faça `git add -- portfolio/` e execute `make verificar-publicacao`. Os caminhos anteriores estão registrados no manifesto e o verificador confere a correspondência com os arquivos atuais. Os índices não comprovam autoria nem conteúdo de anexos.
+
+## Materiais derivados
+
+O manifesto registra em `derivados` a origem exata de cada membro ZIP publicado em `codigo-fonte/`. O verificador compara os bytes com o ZIP original. A promoção de novos originais continua exigindo revisão; a extração não constitui autorização de redistribuição de conteúdo coletivo, dependências ou dados.
