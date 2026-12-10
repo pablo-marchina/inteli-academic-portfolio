@@ -6,6 +6,19 @@ Academic work and individual technical artifacts developed throughout the underg
 
 **Technical focus:** programming fundamentals, web development, mathematics, machine learning, reproducible artifact organization and provenance. The catalog distinguishes submitted files from attendance records and does not certify authorship, grades or complete coverage. Public materials must remain subject to authorization and privacy review.
 
+## Selected academic evidence
+
+| Module | Inspectable artifact |
+| --- | --- |
+| Digital games | [Hard Trial — JavaScript/Phaser](portfolio/01-jogos-digitais/unidade-04/projeto-individual-parte-4-entrega-do-projeto-c882c4055b/README.md) |
+| Web systems | [Frontend and design guide](portfolio/02-sistemas-web/unidade-05/atividade-ponderada-de-design-02-guia-de-estilos-e-front-end-ed514d267f/README.md) |
+| Machine learning | [Probabilistic match prediction notebook](portfolio/03-machine-learning/unidade-09/computing-graded-assignment-2-predictive-model-contest-due-in-week-9-c5357d750f/README.md) |
+
+The collection separates original submitted artifacts, review and explicit publication. The [SHA-256 manifest](portfolio/manifest.json) records integrity, not grades or independent authorship certification. Keep publication permission, personal data and source licenses under review.
+
+[Technical case study](https://pablo-marchina.github.io/case-studies.html#academic).
+
+
 ---
 
 # Inteli — Academic Portfolio
